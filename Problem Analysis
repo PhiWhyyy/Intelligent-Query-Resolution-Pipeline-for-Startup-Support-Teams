@@ -1,0 +1,29 @@
+In this case, the support team reported that approximately 75% of incoming client queries are repetitive. This leads to:
+
+Increased operational cost
+Slower resolution time
+Consultants spending time on low-value tasks
+Reduced focus on high-complexity client issues
+Declining customer trust and lower conversion or return rates
+
+However, fully removing human interaction is not ideal, as clients value direct engagement with consultants.
+
+Objective
+
+Design a scalable query resolution pipeline that:
+
+Automates responses for repetitive queries.
+Preserves human interaction where needed.
+Allows consultants to focus on complex or high-value cases.
+Maintains engagement with leads and existing clients.
+
+Problem Analysis
+Ensures professional behavior from both clients and consultants.
+
+| Problem                            | Impact                    |
+| ---------------------------------- | ------------------------- |
+| 75% repetitive queries             | Waste of consultant time  |
+| Limited consultants                | Slow response time        |
+| Manual response system             | High operational cost     |
+| Lack of query prioritization       | Complex cases delayed     |
+| Reduced human touch when automated | Lower client satisfaction |
